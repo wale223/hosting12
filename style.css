@@ -1,0 +1,68 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 100px;
+    background: pink;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1{
+    font-size: 2em;
+    margin: 20px;
+    color: #b30000;
+}
+
+.buttons{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+button{
+    font-size: 20px;
+    padding: 12px 20px;
+    width: 200px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    transition: transform 0.2s ease;
+}
+
+#yes{
+    background: red;
+    color: white;
+}
+
+#no{
+    background: grey;
+    color: white;
+}
+
+.heart{
+    position: fixed;
+    bottom: 0;
+    font-size: 24px;
+    animation: floatUp linear forwards;
+    pointer-events: none;
+}
+
+@keyframes floatUp{
+    from { transform: translateY(0); opacity: 1; }
+    to { transform: translateY(-100vh); opacity: 0;}
+}
+
+@media (min-width: 600px){
+    .buttons{
+        flex-direction: row;
+    }
+    button {
+        width: auto;
+        margin: 0 10px;
+    }
+}
+
